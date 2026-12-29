@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Nunca subir datos financieros
+*.xls
+*.xlsx
+*.pdf
+*.csv
